@@ -11,7 +11,7 @@ Contents
 API
 ===
 * [Unit Registry](Unit-Registry)
-* Quantity
+* [Quantity](Quantity)
 * Unit
 * Dimension
 * Constant
