@@ -8,7 +8,7 @@ Constructor
 The constructor can be used to include uncertainty either as variance or standard-deviation. Otherwise the common way to create a quantity is to propagate it with a unit.
 
 ###Examples
-Create units from the unit definitions in the [unit registry](../Unit-Registry).
+Create units from the unit definitions in the [unit registry](Unit-Registry).
 
     >> ureg = Quantities.unitRegistry;
 
@@ -54,7 +54,13 @@ Convert the quantity to the specified units.
 
 Overloaded Methods
 ==================
-Some basic operations and functions have been overloaded to propagate units and uncertainty. Units must retain dimensionality or be dimensionless as necessary.
+Some basic operations and functions have been overloaded to propagate units and uncertainty.
+
+Operations
+----------
+Units must retain dimensionality or be dimensionless as necessary.
+
+`plus`, `minus`, `times`, `mtimes`, `power`, `mpower`, `sqrt`, `rdivide`, `mrdivide`, `ldivide`, `mldivide`, `uplus`, `uminius`, `sin`, `cos`, `tan`, `log`, `log2` and `log10`
 
     >> sqrt(3*ureg.m*ureg.m)
     ans = 1.73205 ± 0 [meter];
@@ -70,10 +76,6 @@ For example, transcendental functions must be dimensionless.
     >> sin(3 *ureg.m)
     Error using Quantities.quantity/sin (line 284)
     Sine argument must be a dimensionless unit, IE: radians, degrees, etc.
-
-Operations
-----------
-`plus`, `minus`, `times`, `mtimes`, `power`, `mpower`, `sqrt`, `rdivide`, `mrdivide`, `ldivide`, `mldivide`, `uplus`, `uminius`, `sin`, `cos`, `tan`, `log`, `log2` and `log10`
 
 Reference
 ---------
