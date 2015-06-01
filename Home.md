@@ -5,8 +5,8 @@ This will serve as source for documentation until [gh-pages](http://mikofski.git
 Contents
 ========
 * Introduction
-* [Installation](../../blob/master/README.md#installation)
-* [Usage](../../blob/master/README.md#usage)
+* [Installation](../blob/master/README.md#installation)
+* [Usage](../blob/master/README.md#usage)
 
 API
 ===
