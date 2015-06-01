@@ -10,7 +10,7 @@ The constructor accepts optional variable argument inputs.
     ureg = unitRegistry([xmlfile='default_en.xml',verbosity=2])
 
 * **`xmlfile`** <*str*> - Full path to an XML file with unit, dimension, prefix and constant definitions. The format for this file is described in a different section. [`'default_en.xml'`]
-* **`verbosity`** <*int*> - Level of verbosity desired: 0=none, 1=info, 2=debug, 3=warning. [2]
+* **`verbosity`** <*int*> - Level of verbosity desired: 0=none, 1=info, 2=debug, 3=warning. [debug]
 
 `subsref`
 ---------
