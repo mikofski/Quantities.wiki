@@ -10,7 +10,7 @@ Contents
 
 API
 ===
-* Unit Registry
+* [Unit Registry](Unit-Registry)
 * Quantity
 * Unit
 * Dimension
