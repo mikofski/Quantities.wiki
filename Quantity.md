@@ -24,15 +24,17 @@ Using propagation.
 
 Using arbitrary dimension and unit definitions.
 
-    >> b_dim = Quantities.dimension('bar',1)
-    b_dim = dimension with properties:
+    >> bar_dim = Quantities.dimension('bar',1)
+    bar_dim = dimension with properties:
               name: 'bar'
              value: 1
         dimensions: {'bar'}
            degrees: 1
        double data: 1
-    >> foo_unit = Quantities.unit('foo',b_dim,1,0,{'fb'})
-    foo_unit = foo [bar] = 1 [foo] (fb)
+    >> ureg('bar_dim') = bar_dim % add to unit registry
+    >> foo_unit = Quantities.unit('foo',bar_dim,1,0)
+    foo_unit = foo [bar] = 1 [foo]
+    >> ureg('foo_unit') = foo_unit % add to unit registry
     >> foobar = Quantities.quantity(3.21,0.456,foo_unit)
     foobar = 3.21 ± 0.456 [foo];
 
