@@ -4,15 +4,15 @@ This will serve as source for documentation until [gh-pages](http://mikofski.git
 
 Contents
 ========
-Introduction
-Installation
-Usage
+* Introduction
+* Installation
+* Usage
 
 API
 ===
-Unit Registry
-Quantity
-Unit
-Dimension
-Constant
+* Unit Registry
+* Quantity
+* Unit
+* Dimension
+* Constant
 
