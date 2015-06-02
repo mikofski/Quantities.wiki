@@ -83,7 +83,7 @@ Convert the quantity to the specified units.
 
     converted_quantity = old_quantity(new_units)
 
-**`new_units`** <*`Quantities.unit`*> Specify units to convert old quantity into.
+**`new_units`** <*[`Quantities.unit`](Unit)*> Specify units to convert old quantity into.
 
 ###Example
 
