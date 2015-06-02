@@ -10,7 +10,7 @@ This will serve as source for documentation until `gh-pages` are generated.
 #API
 * [Unit Registry](Unit-Registry)
 * [Quantity](Quantity)
-* Unit
+* [Unit](Unit)
 * Dimension
 * Constant
 
