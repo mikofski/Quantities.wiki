@@ -97,6 +97,13 @@ Some basic operations and functions have been overloaded to propagate units and 
 ##Operations
 The following operations are currently overloaded.
 
+|`plus`|`minus`|`times`|
+|`mtimes`|`power`|`mpower`|`sqrt`|
+|`rdivide`|`mrdivide`|`ldivide`|
+|`mldivide`|`uplus`|`uminius`|
+|`sin`|`cos`|`tan`|`log`|
+|`log2`|`log10`||
+
 > `plus`, `minus`, `times`, `mtimes`, `power`, `mpower`, `sqrt`, `rdivide`, `mrdivide`, `ldivide`, `mldivide`, `uplus`, `uminius`, `sin`, `cos`, `tan`, `log`, `log2` and `log10`
 
 Units must retain dimensionality or be dimensionless as necessary.
