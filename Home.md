@@ -3,8 +3,8 @@ Welcome to the Quantities wiki!
 This will serve as source for documentation until `gh-pages` are generated.
 
 #Contents
-* [Introduction](#Introduction)
-* [API](#API)
+* [Introduction](#introduction)
+* [API](#api)
 * [Installation](../blob/master/README.md#installation)
 * [Usage](../blob/master/README.md#usage)
 * [Units Definition File](Units-Definition-File)
