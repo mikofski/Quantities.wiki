@@ -31,4 +31,4 @@ Elements have sub-elements and attributes.
 * `value` - The value of the constant.
 * `<alias></aliases>` - Alternate names for the constant, list as many as needed.
 
-For examples of each please see the XML files in the [master branch](../blob/master).
+For examples of each please see the XML files in the [master branch](..).
