@@ -2,13 +2,13 @@ Unit Registry is a [MATLAB containers.Map](http://www.mathworks.com/help/matlab/
 
 #Properties
 
-* **`xmlfile`** *<`char`>* - The path to a units definition file.
-* **`prefixes`** *<`cell`>* - Cell string of prefixes in the unit registry.
-* **`dimensions`** *<`cell`>* - Cell string of dimensions in the unit registry.
-* **`units`** *<`cell`>* - Cell string of units in the unit registry.
-* **`constants`** *<`cell`>* - Cell string of constants in the unit registry.
-* **`verbosity`** *<`double`>* - Level of verbosity: 0=none, 1=info, 2=debug, 3=warning.
-* **`status`** *<`double`>* - Status of parsing definition file: 0=success, -1=failure.
+* **`xmlfile`** <*`char`*> - The path to a units definition file.
+* **`prefixes`** <*`cell`*> - Cell string of prefixes in the unit registry.
+* **`dimensions`** <*`cell`*> - Cell string of dimensions in the unit registry.
+* **`units`** <*`cell`*> - Cell string of units in the unit registry.
+* **`constants`** <*`cell`*> - Cell string of constants in the unit registry.
+* **`verbosity`** <*`double`*> - Level of verbosity: 0=none, 1=info, 2=debug, 3=warning.
+* **`status`** <*`double`*> - Status of parsing definition file: 0=success, -1=failure.
 
 #Methods
 
