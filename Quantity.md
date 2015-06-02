@@ -107,8 +107,6 @@ The following operations are currently overloaded.
 |`rdivide`|`mrdivide`|`log10`       |         |
 |`ldivide`|`mldivide`|              |         |
 
-> `plus`, `minus`, `times`, `mtimes`, `power`, `mpower`, `sqrt`, `rdivide`, `mrdivide`, `ldivide`, `mldivide`, `uplus`, `uminius`, `sin`, `cos`, `tan`, `log`, `log2` and `log10`
-
 Units must retain dimensionality or be dimensionless as necessary.
 
     >> sqrt(3*ureg.m*ureg.m)
