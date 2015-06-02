@@ -14,6 +14,13 @@ A quantity is represented by an average value, a measure of uncertainty and unit
 ##Constructor
 The constructor can be used to include uncertainty either as variance or standard-deviation. Otherwise the common way to create a quantity is to propagate it with a unit.
 
+    Quantities.quantity(average[,stdev][,units][,variance])
+
+* **`average`** *<`double`>* - The mean value of the quantity.
+* **`stdev`** *<`double`>* - The standard deviation of the quantity.
+* **`units`** *<[`Quantities.unit`](Unit)>* - The units of the quantity.
+* **`variance`** *<`double`>* - If variance is given, it will trump `stdev`.
+
 ###Examples
 Create units from the unit definitions in the [unit registry](Unit-Registry):
 
