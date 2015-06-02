@@ -22,7 +22,7 @@ A unit is defined by a name, dimensionality, equivalent value in base units, off
 * **`name`** <*`char`*>  - Name of the unit.
 * **`dimensionality`** <*`Quantities.dimension`*>  - Dimensions of the units.
 * **`value`** <*`Quantities.quantity`*>  - Equivalent value of units in base units.
-* **`offset`** <*`Quantity.quantity`*>  - Offset from base units.
+* **`offset`** <*`Quantities.quantity`*>  - Offset from base units.
 * **`aliases`** <*`cell`*>  - Cell string of aliases.
 
 If no arguments are given, then `Quantities.unit.DIMENSIONLESS` is returned. If dimensionality is given as empty, `[]` then the dimensionality is dimensionless. The value of all base units is the one. If offset is given as empty, then it will be set to zero. Aliases are optional. If aliases are given as empty then there are no aliases.
