@@ -1,7 +1,6 @@
-A quantity is a new user defined class that overloads the [MATLAB builtin double class](http://www.mathworks.com/help/matlab/ref/double.html). Quantities have additional units and uncertainty properties and overload many double methods to propagate units and uncertainty.
+A quantity is a new user defined class that overloads the [MATLAB builtin double class](http://www.mathworks.com/help/matlab/ref/double.html). A quantity is represented by an average value, a measure of uncertainty and units. Quantities overload many double methods to propagate units and uncertainty.
 
 #Properties
-A quantity is represented by an average value, a measure of uncertainty and units. A quantity can be initiated with either a standard deviation or a variance. If both are given the variance will be used, and the argument input provided for the standard deviation will be ignored.
 
 * **`average`** <*`double`*> - The mean value of the quantity.
 * **`variance`** <*`double`*> - A measure of the uncertainty of the quantity.
@@ -20,6 +19,8 @@ The constructor can be used to include uncertainty either as variance or standar
 * **`stdev`** <*`double`*> - The standard deviation of the quantity.
 * **`units`** <*[`Quantities.unit`](Unit)*> - The units of the quantity.
 * **`variance`** <*`double`*> - If variance is given, it will trump `stdev`.
+
+A quantity can be initiated with either a standard deviation or a variance. If both are given the variance will be used, and the argument input provided for the standard deviation will be ignored.
 
 ###Examples
 Create units from the unit definitions in the [unit registry](Unit-Registry):
