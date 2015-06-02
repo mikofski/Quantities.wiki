@@ -1,7 +1,6 @@
-A unit is a user defined class that represents a unit of measure.
+A unit is a user defined class that represents a unit of measure. Units are composed of a name, dimensionality, a base system equivalent value, an offset, aliases, bases and the corresponding degree of each base.
 
 #Properties
-Units are composed of a name, dimensionality, a base system equivalent value, an offset, aliases, bases and the corresponding degree of each base.
 
 * **`name`** <*`char`*> - The name of the unit.
 * **`dimensionality`** <*`Quantities.dimension`*> - An object that represents the dimensionality of the unit.
