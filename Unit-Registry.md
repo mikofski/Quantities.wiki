@@ -15,7 +15,7 @@ Unit Registry is a [MATLAB containers.Map](http://www.mathworks.com/help/matlab/
 ##Constructor
 The constructor accepts optional variable argument inputs.
 
-    ureg = unitRegistry([xmlfile='default_en.xml',verbosity=2])
+    ureg = unitRegistry([xmlfile='default_en.xml'][,verbosity=2])
 
 * **`xmlfile`** <*`char`*> - Full path to an XML file with unit, dimension, prefix and constant definitions. The format for this file is described in a different section. [`'default_en.xml'`]
 * **`verbosity`** <*`double`*> - Level of verbosity desired: 0=none, 1=info, 2=debug, 3=warning. [debug]
