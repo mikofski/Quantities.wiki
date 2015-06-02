@@ -97,6 +97,8 @@ Some basic operations and functions have been overloaded to propagate units and 
 ##Operations
 The following operations are currently overloaded.
 
+|operations|operations|operations|
+|----|----|----|
 |`plus`|`minus`|`times`|
 |`mtimes`|`power`|`mpower`|`sqrt`|
 |`rdivide`|`mrdivide`|`ldivide`|
