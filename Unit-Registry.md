@@ -7,8 +7,8 @@ The constructor accepts optional variable argument inputs.
 
     ureg = unitRegistry([xmlfile='default_en.xml',verbosity=2])
 
-* **`xmlfile`** <*str*> - Full path to an XML file with unit, dimension, prefix and constant definitions. The format for this file is described in a different section. [`'default_en.xml'`]
-* **`verbosity`** <*int*> - Level of verbosity desired: 0=none, 1=info, 2=debug, 3=warning. [debug]
+* **`xmlfile`** <*`char`*> - Full path to an XML file with unit, dimension, prefix and constant definitions. The format for this file is described in a different section. [`'default_en.xml'`]
+* **`verbosity`** <*`double`*> - Level of verbosity desired: 0=none, 1=info, 2=debug, 3=warning. [debug]
 
 ##`subsref`
 Subscript referencing is overloaded so that items can be referenced using either the primary key or aliases and combinations of prefixes and prefix aliases. Dot notation references can also be used.
