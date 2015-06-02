@@ -15,8 +15,20 @@ Elements have sub-elements and attributes.
 ###`<unit></unit>`
 * `name` - The name of the unit.
 * `dimensionality` - The dimensionality of the unit.
-* `<alias></aliases> - An alternate name for the unit, list as many as needed.
+* `<alias></aliases>` - An alternate name for the unit, list as many as needed.
 
 ###`<dimension></dimension>`
 * `name` - The name of the unit.
 * `value` - Definition of the dimension if it is derived from other dimensions.
+
+###`<prefix></prefix>`
+* `name` - The name of the prefix.
+* `value` - The value of the prefix. This is the factor the prefix applies.
+* `<alias></aliases>` - Alternate names for the prefix, list as many as needed.
+
+###`<constant></constant>`
+* `name` - The name of the constant.
+* `value` - The value of the constant.
+* `<alias></aliases>` - Alternate names for the constant, list as many as needed.
+
+For examples of each please see the XML files in the [master branch](../blob/master).
