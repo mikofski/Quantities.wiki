@@ -6,6 +6,7 @@ This will serve as source for documentation until `gh-pages` are generated.
 * [Introduction](#Introduction)
 * [Installation](../blob/master/README.md#installation)
 * [Usage](../blob/master/README.md#usage)
+* [Units Definition File](Units-Definition-File)
 
 #API
 * [Unit Registry](Unit-Registry)
