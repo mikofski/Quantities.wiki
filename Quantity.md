@@ -3,11 +3,11 @@ A quantity is a new user defined class that overloads the [MATLAB builtin double
 #Properties
 A quantity is represented by an average value, a measure of uncertainty and units. A quantity can be initiated with either a standard deviation or a variance. If both are given the variance will be used, and the argument input provided for the standard deviation will be ignored.
 
-* **`average`** *<`double`>** - The mean value of the quantity.
-* **`variance`** *<`double`>** - A measure of the uncertainty of the quantity.
-* **`stdev`** *<`double`>** - The square root of the variance.
-* **`relative`** *<`double`>** - Standard deviation relative to the average.
-* **`units`** *<[`Quantities.unit`](Unit)>* - The units of the quantity.
+* **`average`** <*`double`*> - The mean value of the quantity.
+* **`variance`** <*`double`*> - A measure of the uncertainty of the quantity.
+* **`stdev`** <*`double`*> - The square root of the variance.
+* **`relative`** <*`double`*> - Standard deviation relative to the average.
+* **`units`** <*[`Quantities.unit`](Unit)*> - The units of the quantity.
 
 #Methods
 
@@ -16,10 +16,10 @@ The constructor can be used to include uncertainty either as variance or standar
 
     Quantities.quantity(average[,stdev][,units][,variance])
 
-* **`average`** *<`double`>* - The mean value of the quantity.
-* **`stdev`** *<`double`>* - The standard deviation of the quantity.
-* **`units`** *<[`Quantities.unit`](Unit)>* - The units of the quantity.
-* **`variance`** *<`double`>* - If variance is given, it will trump `stdev`.
+* **`average`** <*`double`*> - The mean value of the quantity.
+* **`stdev`** <*`double`*> - The standard deviation of the quantity.
+* **`units`** <*[`Quantities.unit`](Unit)*> - The units of the quantity.
+* **`variance`** <*`double`*> - If variance is given, it will trump `stdev`.
 
 ###Examples
 Create units from the unit definitions in the [unit registry](Unit-Registry):
