@@ -1,28 +1,26 @@
-A quantity is a new user defined class that overloads [MATLAB builtin double class](http://www.mathworks.com/help/matlab/ref/double.html). Quantities have additional units and uncertainty properties and overload many double methods to propagate units and uncertainty.
+A quantity is a new user defined class that overloads the [MATLAB builtin double class](http://www.mathworks.com/help/matlab/ref/double.html). Quantities have additional units and uncertainty properties and overload many double methods to propagate units and uncertainty.
 
-Methods
-=======
+#Methods
 
-Constructor
------------
+##Constructor
 The constructor can be used to include uncertainty either as variance or standard-deviation. Otherwise the common way to create a quantity is to propagate it with a unit.
 
 ###Examples
-Create units from the unit definitions in the [unit registry](Unit-Registry).
+Create units from the unit definitions in the [unit registry](Unit-Registry):
 
     >> ureg = Quantities.unitRegistry;
 
-Using the constructor.
+Use the constructor to specify uncertainty:
 
     >> x = Quantities.quantity(3.21,0.456,ureg.m)
     x = 3.21 ± 0.456 [meter];
 
-Using propagation.
+Create a quantity from a double by propagating units:
 
     >> y = 3.21 * ureg.m
     y = 3.21 ± 0 [meter];
 
-Using arbitrary dimension and unit definitions.
+Define arbitrary dimensions and units and add them to the unit registry:
 
     >> bar_dim = Quantities.dimension('bar',1)
     bar_dim = dimension with properties:
@@ -32,42 +30,64 @@ Using arbitrary dimension and unit definitions.
            degrees: 1
        double data: 1
     >> ureg('bar_dim') = bar_dim % add to unit registry
+
     >> foo_unit = Quantities.unit('foo',bar_dim,1,0)
     foo_unit = foo [bar] = 1 [foo]
     >> ureg('foo_unit') = foo_unit % add to unit registry
+
     >> foobar = Quantities.quantity(3.21,0.456,foo_unit)
     foobar = 3.21 ± 0.456 [foo];
 
-As Quantity
------------
+##As Quantity
 Static method to represent units and doubles as quantities if necessary.
 
-To Base
--------
+    Quantities.quantity.as_quantity(value)
+
+* **`value`** <*`unit`*, *`double`*> - Value to be represented as a quantity.
+
+##To Base
 Converts quantities to their base units.
 
-Convert
--------
+    Quantities.quantity.to_base
+
+###Example
+
+    >> d = 3*ureg.km
+    >> d.to_base
+    ans = 3000 ± 0 [meter];
+
+Quantities are always converted to base during operations.
+
+    >> t = 0.5*ureg.hour
+    >> speed = x/t
+    speed = 1.66667 ± 0 [meter*second^-1];
+
+##Convert
 Convert the quantity to the specified units.
 
     converted_quantity = old_quantity(new_units)
 
-**`new_units`** <*Quantities.unit*> Specify units to convert old quantity into.
+**`new_units`** <*`Quantities.unit`*> Specify units to convert old quantity into.
 
-Overloaded Methods
-==================
+###Example
+
+    >> speed.convert(ureg.mile/ureg.hour)
+    ans = .72823 ± 0 [hour^-1*mile];
+
+#Overloaded Methods
 Some basic operations and functions have been overloaded to propagate units and uncertainty.
 
-Operations
-----------
-Units must retain dimensionality or be dimensionless as necessary.
+##Operations
+The following operations are currently overloaded.
 
-`plus`, `minus`, `times`, `mtimes`, `power`, `mpower`, `sqrt`, `rdivide`, `mrdivide`, `ldivide`, `mldivide`, `uplus`, `uminius`, `sin`, `cos`, `tan`, `log`, `log2` and `log10`
+> `plus`, `minus`, `times`, `mtimes`, `power`, `mpower`, `sqrt`, `rdivide`, `mrdivide`, `ldivide`, `mldivide`, `uplus`, `uminius`, `sin`, `cos`, `tan`, `log`, `log2` and `log10`
+
+Units must retain dimensionality or be dimensionless as necessary.
 
     >> sqrt(3*ureg.m*ureg.m)
     ans = 1.73205 ± 0 [meter];
 
-For example, transcendental functions must be dimensionless.
+Transcendental functions must be dimensionless.
 
     >> sin(45 * ureg.degree)
     ans = 0.707107 ± 0 [dimensionless];
@@ -79,10 +99,8 @@ For example, transcendental functions must be dimensionless.
     Error using Quantities.quantity/sin (line 284)
     Sine argument must be a dimensionless unit, IE: radians, degrees, etc.
 
-Reference
----------
-Many overloaded functions provided added functionality for referencing and manipulating arrays of quantities.
+##Reference
+Other overloaded functions provided functionality for referencing and manipulating arrays of quantities.
 
-`char`, `disp`, `transpose`, `ctranspose`, `subsref`, `subsasgn`, `horzcat`, `vertcat` and `cat`
-
+> `char`, `disp`, `transpose`, `ctranspose`, `subsref`, `subsasgn`, `horzcat`, `vertcat` and `cat`
 
