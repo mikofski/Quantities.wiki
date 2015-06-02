@@ -97,14 +97,15 @@ Some basic operations and functions have been overloaded to propagate units and 
 ##Operations
 The following operations are currently overloaded.
 
-|operations|operations|operations|
-|----|----|----|
-|`plus`|`minus`|`times`|
-|`mtimes`|`power`|`mpower`|`sqrt`|
-|`rdivide`|`mrdivide`|`ldivide`|
-|`mldivide`|`uplus`|`uminius`|
-|`sin`|`cos`|`tan`|`log`|
-|`log2`|`log10`||
+|bitwise  |matrix    |transcendental|unary    |
+|---------|----------|--------------|---------|
+|`plus`   |          |`sin`         |`uplus`  |
+|`minus`  |          |`cos`         |`uminius`|
+|`times`  |`mtimes`  |`tan`         |         |
+|`power`  |`mpower`  |`log`         |         |
+|`sqrt`   |          |`log2`        |         |
+|`rdivide`|`mrdivide`|`log10`       |         |
+|`ldivide`|`mldivide`|              |         |
 
 > `plus`, `minus`, `times`, `mtimes`, `power`, `mpower`, `sqrt`, `rdivide`, `mrdivide`, `ldivide`, `mldivide`, `uplus`, `uminius`, `sin`, `cos`, `tan`, `log`, `log2` and `log10`
 
